@@ -1,0 +1,6 @@
+surface-defect-detection-1/
+datasets/
+
+__pycache__/
+.venv/
+.ipynb_checkpoints/
