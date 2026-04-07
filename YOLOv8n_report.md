@@ -24,6 +24,10 @@ MLP나 CNN같은 모델보다 간단하게 작성할 수 있어 실무에서 실
    * **원인:** 기존에 설치된 PyTorch 버전이 현재 그래픽카드 드라이버(CUDA 13.0)와 호환되지 않아 GPU 할당 과정에서 프리징 발생.
    * **해결:** 기존 `torch`, `torchvision`, `ultralytics`를 완전히 삭제 후, RTX 3060에 가장 안정적인 **CUDA 12.1 버전의 PyTorch로 강제 재설치(`--force-reinstall`)**하여 해결.
 
+3. **API Key 유출**
+   * **원인** Roboflow의 API Key를 코드에 그대로 작성하여 GitHub에 그대로 올리는 상황이 발생.
+   * **해결** Roboflow에서 API Key를 변경 후 새로운 API Key를 env파일에 보관하여 gitignore를 활용해 보안 강화
+   
 ## 3. 1차 학습(Ver 1) 파라미터
 * **데이터셋:** `surface-defect-detection-1/data.yaml` (절대 경로 사용)
 * **Epochs:** 50
