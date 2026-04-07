@@ -1,7 +1,7 @@
 from ultralytics import YOLO
 
 if __name__ == '__main__':
-    model = YOLO(r'surface_defect_results\train_ver1\weights\last.pt')  # 원래는 YOLO('yolov8n.pt')로 시작했지만, 중간에 훈련을 멈추고 다시 시작했기때문에
+    model = YOLO(r'runs\detect\surface_defect_results\train_ver1\weights\last.pt')  # 원래는 YOLO('yolov8n.pt')로 시작했지만, 중간에 훈련을 멈추고 다시 시작했기때문에
                                                                         # 중간 세이브 파일부터 시작
  
     model.train(
